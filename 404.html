@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Page introuvable — Rocket Baguette</title>
+<meta name="description" content="Page introuvable — concept de refonte du site de Rocket Baguette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/logo-rb.png" type="image/png">
+</head>
+<body class="has-concept">
+<aside class="concept" role="note"><span><b>Site concept non officiel</b> · Réalisé par <a href="https://github.com/vozaft" target="_blank" rel="author noopener">vozaft</a>, sans lien avec Rocket Baguette</span></aside>
+<header class="top"><div class="wrap">
+  <a href="index.html" class="logo" aria-label="Rocket Baguette, accueil"><img src="img/logo-rb.png" alt="" width="46" height="46"><b>Rocket<span>Baguette</span></b></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a>
+    <a href="http://rocketbaguette.lmn8.fr" class="ext" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a>
+  </nav>
+  <div class="tsoc" id="tsoc"></div>
+  <a href="https://www.twitch.tv/rocketbaguette/" target="_blank" rel="noopener" class="btn btn-p" aria-label="Regarder le live">Regarder <span class="kbd">R</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><i></i></button>
+</div></header>
+<div class="mnav" id="mnav">
+  <nav aria-label="Menu mobile">
+    <a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a>
+    <a href="http://rocketbaguette.lmn8.fr" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a>
+  </nav>
+  <div class="mfoot">
+    <div class="socials" id="msoc"></div>
+    <a href="https://www.twitch.tv/rocketbaguette/" target="_blank" rel="noopener" class="btn btn-p">Regarder le live</a>
+  </div>
+</div>
+<main class="err-page"><div class="wrap">
+  <div class="mono hboot"><b>&gt;</b> erreur_404 // page_introuvable <span class="cursor"></span></div>
+  <div class="err-code" aria-hidden="true">404</div>
+  <h1>Ballon <em>hors du terrain.</em></h1>
+  <p>Cette page n'existe pas ou a été déplacée. Retour au centre pour relancer la partie.</p>
+  <div class="ctas"><a href="index.html" class="btn btn-p">Retour à l'accueil ▸</a><a href="https://www.twitch.tv/rocketbaguette/" target="_blank" rel="noopener" class="btn btn-g">Voir le live</a></div>
+</div></main>
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="index.html" class="logo"><img src="img/logo-rb.png" alt="" width="46" height="46"><b>Rocket<span>Baguette</span></b></a><p>Esport Rocket League et diffuseur RLCS en français. Casts, compétitions et actu de la plus grande commu francophone du jeu.</p></div>
+      <div class="fcol"><h4>Pages</h4><a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a><a href="http://rocketbaguette.lmn8.fr" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a></div>
+      <div class="fcol"><h4>Réseaux</h4><div class="fsoc" id="fsoc"></div></div>
+      <div class="fcol"><h4>Légal</h4><a href="#">Mentions légales</a></div>
+    </div>
+    <div class="fmark" aria-hidden="true">Rocket Baguette</div>
+    <div class="fbot mono"><span>© <span id="fyear">2026</span> Rocket Baguette</span><span class="credit">Site conçu et développé par <a href="https://github.com/vozaft" target="_blank" rel="author noopener">vozaft</a></span></div>
+  </div>
+</footer>
+<script>
+{
+const I={
+ twitch:'<path d="M4 3h17v11l-5 5h-4l-3 3H7v-3H3V7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 8v5M16 8v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ youtube:'<rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>',
+ x:'<path transform="translate(2.5 2.5) scale(.79)" fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>',
+ discord:'<path d="M7 6.5c3-1.3 7-1.3 10 0l2 3.5c1 2.6 1.3 5 1 7.5-1.6 1.2-3.2 1.9-4.8 2.2l-1-1.8M7 6.5L5 10c-1 2.6-1.3 5-1 7.5 1.6 1.2 3.2 1.9 4.8 2.2l1-1.8M8 16.5c2.6 1.2 5.4 1.2 8 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.3" cy="12.5" r="1.4" fill="currentColor"/><circle cx="14.7" cy="12.5" r="1.4" fill="currentColor"/>',
+ instagram:'<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/>',
+ tiktok:'<path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 3c.4 2.8 2.2 4.6 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ facebook:'<path d="M14 21v-8h3l.5-3.5H14V7.8c0-1 .4-1.8 1.9-1.8H18V3.2c-.6-.1-1.7-.2-2.8-.2-2.6 0-4.2 1.6-4.2 4.4v2.1H8V13h3v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>'
+};
+const ico=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+const S=[
+ ['discord','Discord','https://discord.gg/rocketbaguette','Le QG de la commu, rejoins-nous'],
+ ['twitch','Twitch','https://www.twitch.tv/rocketbaguette/','Les casts en direct'],
+ ['youtube','YouTube','https://www.youtube.com/rocketbaguette/','Replays et best-of'],
+ ['x','X','https://x.com/rocketbaguette','Toutes les actualités'],
+ ['tiktok','TikTok','https://www.tiktok.com/@rocketbaguette','Les meilleures actions'],
+ ['instagram','Instagram','https://www.instagram.com/rocketbaguette','Clips et interviews'],
+ ['facebook','Facebook','https://www.facebook.com/rocketbaguette/','Toutes les annonces']
+];
+const socBtn=s=>`<a class="soc" href="${s[2]}" target="_blank" rel="noopener" aria-label="${s[1]}" title="${s[1]}">${ico(s[0])}</a>`;
+['tsoc','msoc','fsoc'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=S.map(socBtn).join('')});
+document.getElementById('fyear').textContent=new Date().getFullYear();
+const bg=document.querySelector('.burger'),mn=document.getElementById('mnav');
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea|select/i.test(e.target.tagName))return;if(e.key==='r'||e.key==='R')window.open('https://www.twitch.tv/rocketbaguette/','_blank','noopener')});
+if(window.matchMedia)matchMedia('(min-width:1061px)').addEventListener('change',e=>{if(e.matches){bg.setAttribute('aria-expanded',false);mn.classList.remove('open');document.body.classList.remove('nav-open');document.body.style.overflow=''}});
+bg.addEventListener('click',()=>{const o=bg.getAttribute('aria-expanded')!=='true';bg.setAttribute('aria-expanded',o);mn.classList.toggle('open',o);document.body.classList.toggle('nav-open',o);document.body.style.overflow=o?'hidden':''});
+mn.addEventListener('click',e=>{if(e.target.closest('a')){bg.setAttribute('aria-expanded','false');mn.classList.remove('open');document.body.classList.remove('nav-open');document.body.style.overflow=''}});
+}
+</script>
+</body>
+</html>

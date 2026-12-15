@@ -1,0 +1,221 @@
+@use "../../abstracts" as *;
+
+// ===== Bracket : aperçu dans la page + pop-up complète =====
+.bracket {
+  margin-top: var(--card-gap);
+}
+
+.bscroll {
+  overflow-x: auto;
+  scrollbar-color: var(--line2) transparent;
+  padding-bottom: var(--s-1);
+}
+
+// En-tête : titre à gauche, bouton à droite
+.bhd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--s-5);
+
+  h3 {
+    font-size: 30px;
+    margin-top: var(--s-2);
+  }
+}
+
+.bopen {
+  height: 44px;
+  font-size: 15px;
+  padding: 0 var(--s-5);
+}
+
+// Pop-up : un seul scroll, horizontal et vertical, dans #bfull
+.bdlg {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: min(1500px,calc(100vw - 32px));
+  width: 100%;
+  max-height: calc(100vh - 48px);
+  margin: auto;
+  color: var(--text);
+  overflow: hidden;
+
+  &::backdrop {
+    background: rgba(2,6,14,.82);
+    backdrop-filter: blur(6px);
+  }
+}
+
+.bdlg-in {
+  background: var(--panel);
+  border: 1px solid var(--line2);
+  padding: var(--pad);
+  max-height: calc(100vh - 48px);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  .bhd {
+    flex: none;
+  }
+}
+
+#bfull {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-color: var(--line2) transparent;
+}
+
+.bclose {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  border: 1px solid var(--line2);
+  color: var(--text);
+  font-size: 18px;
+  cursor: pointer;
+  transition: .2s;
+
+  &:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+}
+
+// Upper / Lower bracket
+.bside + .bside {
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+}
+
+.bs-t {
+  display: inline-block;
+  font: 800 18px var(--disp);
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--blue2);
+  margin-bottom: var(--s-4);
+
+  &.lo {
+    color: var(--gold);
+  }
+}
+
+// Arbre : une colonne par tour
+.btree {
+  display: flex;
+  gap: var(--s-4);
+  min-width: max-content;
+
+  // Aperçu : les colonnes se partagent la largeur, sans scroll
+  &.fit {
+    min-width: 0;
+
+    .bcol {
+      width: auto;
+      flex: 1 1 0;
+      min-width: 150px;
+    }
+  }
+}
+
+.bcol {
+  width: 176px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bh {
+  display: block;
+  font-size: 10px;
+  color: var(--dim);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: var(--s-3);
+}
+
+.bms {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: var(--s-2);
+}
+
+// Match : deux équipes, la gagnante en clair et son score en doré
+.bm {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  position: relative;
+
+  // Match à venir : date et horaire au-dessus des équipes
+  &.next {
+    border-color: rgba(255,197,61,.35);
+  }
+
+  small {
+    display: block;
+    font: 600 9px var(--mono);
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--gold);
+    padding: var(--s-1) var(--s-2) 0;
+  }
+}
+
+.bt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-2);
+  font: 700 13px var(--body);
+  color: var(--soft);
+
+  & + & {
+    border-top: 1px solid var(--line);
+  }
+
+  span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  b {
+    font: 800 15px var(--disp);
+    font-style: italic;
+    min-width: 14px;
+    text-align: right;
+  }
+
+  &.w {
+    color: var(--text);
+
+    b {
+      color: var(--gold);
+    }
+  }
+
+  &.l {
+    color: var(--dim);
+  }
+
+  &.tbd {
+    color: var(--dim);
+    font-weight: 500;
+    font-style: italic;
+  }
+}

@@ -1,0 +1,118 @@
+@use "../abstracts" as *;
+
+// ===== Footer =====
+footer {
+  border-top: 1px solid var(--line);
+  background: var(--navy);
+  padding: var(--s-9) 0 var(--s-6);
+  position: relative;
+  z-index: 1;
+}
+
+// Logo et description | Pages | Réseaux | Légal
+.fgrid {
+  display: grid;
+  grid-template-columns: minmax(0,1.6fr) repeat(3,minmax(0,1fr));
+  gap: var(--s-6);
+
+  // Tablette et mobile : deux colonnes, les réseaux passent sous Rocket Baguette
+  @include below($bp-md) {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  p {
+    color: var(--dim);
+    font-size: 15px;
+    margin-top: var(--s-4);
+    max-width: 320px;
+  }
+}
+
+.fcol {
+  h4 {
+    font: 800 16px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--gold);
+    margin-bottom: var(--s-3);
+  }
+
+  a {
+    display: block;
+    color: var(--soft);
+    padding: var(--s-1) 0;
+    font-size: 15px;
+
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  // Les icônes réseaux gardent leur propre style de lien
+  .soc {
+    display: grid;
+    padding: 0;
+    color: var(--text);
+
+    &:hover {
+      color: var(--navy);
+    }
+  }
+}
+
+.fsoc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-top: var(--s-1);
+  max-width: 230px;
+
+  .soc {
+    width: 38px;
+    height: 38px;
+
+    svg {
+      width: 17px;
+      height: 17px;
+    }
+  }
+}
+
+// Nom du site en filigrane
+.fmark {
+  margin-top: var(--s-8);
+  font: 800 clamp(48px,11vw,168px)/.85 var(--disp);
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: -.01em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(124,180,255,.16);
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: center;
+  user-select: none;
+}
+
+// Copyright et crédit
+.fbot {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+}
+
+.credit a {
+  color: var(--text);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 1px;
+  transition: color .2s;
+
+  &:hover {
+    color: var(--gold);
+  }
+}

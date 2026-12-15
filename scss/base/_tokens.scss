@@ -1,0 +1,59 @@
+@use "../abstracts" as *;
+
+// VOICE  : la voix d'un plateau de cast, énergique, en VF, jamais criarde.
+// IDEA   : la page se comporte comme l'habillage du stream Rocket Baguette (lower-thirds, ticker).
+// PICTURE: une vue tactique d'arène animée, cadrée comme le player Twitch.
+// COLOUR+TYPE: nuit bleu marine du logo, bleu boost en dominante, doré « croûte de baguette »
+//              en accent, rouge live. Saira Condensed italique pour les titres, Barlow pour
+//              le texte, JetBrains Mono pour les données.
+// LAYOUT : header fixe, hero plein écran + ticker, puis sections en bandes pleine largeur.
+
+// ===== Design tokens (custom properties lues à l'exécution) =====
+:root {
+  color-scheme: dark;
+  --bg: #050b16;
+  --navy: #041123;
+  --panel: #0a1528;
+  --panel2: #0f1e38;
+  --line: rgba(160,190,255,.11);
+  --line2: rgba(160,190,255,.22);
+  --text: #e9eef8;
+  --soft: #b9c3d6;
+  --dim: #7d89a0;
+  --blue: #3b8bff;
+  --blue2: #7cb4ff;
+  --gold: #ffc53d;
+  --gold2: #ffd977;
+  --red: #ff3d52;
+  --green: #3ddc97;
+  --disp: "Saira Condensed",system-ui,sans-serif;
+  --body: Barlow,system-ui,sans-serif;
+  --mono: "JetBrains Mono",ui-monospace,Menlo,monospace;
+  --cut: 14px;
+
+  // Échelle d'espacement
+  // 4 · 8 · 12 · 16 · 24 · 32 · 40 · 48 · 64 · 80 · 96 · 128
+  // Toutes les marges, paddings et gouttières du site utilisent ces valeurs.
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 40px;
+  --s-8: 48px;
+  --s-9: 64px;
+  --s-10: 80px;
+  --s-11: 96px;
+  --s-12: 128px;
+  --section-y: clamp(80px,9vw,128px); // haut/bas de chaque section
+  --head-gap: var(--s-8);             // entre un titre de section et son contenu
+  --block-gap: var(--s-9);            // entre deux colonnes
+  --card-gap: var(--s-4);             // entre deux cartes
+  --pad: clamp(24px,3vw,32px);        // intérieur des cartes
+  --nav-h: 70px;
+
+  // Conteneur unique : 1200px de contenu max, gouttières fluides
+  --content: 1200px;
+  --gut: clamp(18px,5vw,64px);
+}

@@ -1,0 +1,102 @@
+@use "../../abstracts" as *;
+
+// ===== Discord et réseaux =====
+.join {
+  display: grid;
+  grid-template-columns: minmax(0,1.1fr) minmax(0,1fr);
+  gap: var(--s-8);
+  align-items: center;
+  padding: clamp(32px,5vw,64px);
+  background: linear-gradient(120deg,var(--navy),#0b2150);
+  border: 1px solid var(--line2);
+  position: relative;
+  overflow: hidden;
+
+  @include below($bp-stack) {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  // Logo en filigrane
+  &::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 320px;
+    height: 320px;
+    background: url(../img/logo-rb-blanc.png) center/contain no-repeat;
+    opacity: .06;
+    pointer-events: none;
+  }
+
+  p {
+    color: var(--soft);
+    margin: var(--s-4) 0 var(--s-6);
+    max-width: 520px;
+  }
+}
+
+.sgrid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: var(--s-2);
+
+  @include below($bp-sm) {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
+// Tuile réseau ; Discord en premier, sur toute la largeur
+.sg {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-4);
+  background: rgba(5,11,22,.6);
+  border: 1px solid var(--line);
+  transition: .2s;
+
+  &:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  svg {
+    width: 22px;
+    height: 22px;
+    flex: none;
+  }
+
+  b {
+    font: 800 18px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+  }
+
+  small {
+    display: block;
+    font: 500 11px var(--mono);
+    color: var(--dim);
+  }
+
+  &.dc {
+    grid-column: span 2;
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+
+    @include below($bp-sm) {
+      grid-column: auto;
+    }
+
+    small {
+      color: rgba(255,255,255,.75);
+    }
+
+    &:hover {
+      background: #5a9dff;
+      color: #fff;
+    }
+  }
+}

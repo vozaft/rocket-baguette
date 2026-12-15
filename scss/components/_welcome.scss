@@ -1,0 +1,137 @@
+@use "../abstracts" as *;
+
+// ===== Pop-up d'accueil (contexte de la maquette, ouverte au chargement) =====
+.wdlg {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  width: min(620px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  margin: auto;
+  color: var(--text);
+  overflow: visible;
+  outline: 0;
+
+  &::backdrop {
+    background: rgba(2,6,14,.82);
+    backdrop-filter: blur(6px);
+  }
+}
+
+// Les coins dorés (.brk) sont sur le cadre, qui ne défile pas :
+// seul .wdlg-sc défile, verticalement uniquement.
+.wdlg-in {
+  background: var(--panel);
+  border: 1px solid var(--line2);
+  max-height: calc(100vh - 48px);
+  display: flex;
+  flex-direction: column;
+}
+
+.wdlg-sc {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: var(--s-8);
+  overflow-x: hidden;
+  overflow-y: auto;
+  outline: 0;
+  scrollbar-color: var(--line2) transparent;
+
+  @include below($bp-sm) {
+    padding: var(--s-6) var(--s-5);
+  }
+}
+
+.wdlg-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--s-4);
+  margin-bottom: var(--s-4);
+
+  .mono {
+    @include mono-label;
+    color: var(--gold);
+    letter-spacing: .08em;
+  }
+
+  h2 {
+    margin: var(--s-2) 0 0;
+    font: 900 clamp(30px, 6vw, 40px)/1 var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+
+    span {
+      color: var(--blue2);
+    }
+  }
+}
+
+.wdlg-lead {
+  margin: 0 0 var(--s-6);
+  color: var(--dim);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.wdlg-pts {
+  list-style: none;
+  margin: 0 0 var(--s-7);
+  padding: 0;
+  display: grid;
+  gap: var(--s-4);
+
+  li {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: var(--s-4);
+    align-items: start;
+  }
+
+  i {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    background: var(--bg);
+    border: 1px solid var(--line2);
+    color: var(--gold);
+    font: 700 13px var(--mono);
+    font-style: normal;
+    @include chamfer(8px);
+  }
+
+  b {
+    display: block;
+    margin-bottom: var(--s-1);
+    font: 800 17px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+  }
+
+  p {
+    margin: 0;
+    color: var(--dim);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+}
+
+.wdlg-ft {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  padding-top: var(--s-6);
+  border-top: 1px solid var(--line);
+
+  .sig {
+    @include mono-label(12px);
+
+    a {
+      color: var(--gold);
+    }
+  }
+}

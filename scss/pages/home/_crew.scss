@@ -1,0 +1,139 @@
+@use "../../abstracts" as *;
+
+// ===== Crew : casters puis équipes en coulisses =====
+.crew {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr)); // 8 membres : 2 lignes de 4
+  gap: var(--card-gap);
+
+  @include below($bp-sm) {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+.cm {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: var(--s-5) var(--s-4) var(--s-4);
+  text-align: center;
+  transition: .25s;
+
+  &:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+
+    .hex.ph img {
+      transform: scale(1.06);
+    }
+  }
+
+  // Hexagones bleus et dorés en alternance
+  &:nth-child(even) .hex {
+    background: linear-gradient(150deg,var(--gold),#a86d0c);
+    color: var(--navy);
+  }
+
+  b {
+    display: block;
+    font: 800 19px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    @include below($bp-sm) {
+      font-size: 15px;
+    }
+  }
+
+  > span {
+    @include mono-label;
+  }
+}
+
+// Réseaux du caster, sous son rôle
+.cm-soc {
+  display: flex;
+  justify-content: center;
+  gap: var(--s-2);
+  margin-top: var(--s-3);
+
+  .soc {
+    width: 34px;
+    height: 34px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+.hex {
+  width: 84px;
+  height: 94px;
+  margin: 0 auto var(--s-4);
+  display: grid;
+  place-items: center;
+  font: 800 32px var(--disp);
+  font-style: italic;
+  color: #fff;
+  clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  background: linear-gradient(150deg,var(--blue),#14326e);
+
+  // Photo du caster
+  &.ph {
+    padding: 0;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .3s;
+    }
+  }
+}
+
+.teams {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--card-gap);
+  margin-top: var(--card-gap);
+
+  @include below($bp-wide) {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
+// Équipe : libellé doré, noms en pastilles à la ligne
+.tm {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-3);
+  padding: var(--s-4) var(--s-5);
+  border: 1px solid var(--line);
+  background: rgba(10,21,40,.6);
+
+  .mono {
+    flex: none;
+    color: var(--gold);
+  }
+
+  div {
+    display: flex;
+    gap: var(--s-2);
+    flex-wrap: wrap;
+
+    span {
+      font: 600 14px var(--disp);
+      text-transform: uppercase;
+      letter-spacing: .05em;
+      padding: var(--s-1) var(--s-3);
+      border: 1px solid var(--line2);
+    }
+  }
+}

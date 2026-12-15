@@ -1,0 +1,11 @@
+// ===== Variables Sass (compilation uniquement) =====
+// Les custom properties CSS (--gold, --line…) restent dans base/_tokens.scss :
+// elles sont lues à l'exécution et ne doivent pas être remplacées par des variables Sass.
+
+// Points de rupture
+$bp-xs: 380px;    // petit mobile (nom du logo masqué)
+$bp-sm: 600px;    // mobile
+$bp-stack: 960px; // grilles principales sur une colonne
+$bp-md: 1060px;   // tablette (menu burger)
+$bp-wide: 1100px; // grilles de cartes resserrées
+$bp-lg: 1240px;   // petit bureau (réseaux de la barre du haut masqués)

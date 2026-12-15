@@ -1,0 +1,39 @@
+@use "../abstracts" as *;
+
+// ===== Page 404 =====
+.err-page {
+  min-height: calc(100vh - 160px);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: var(--s-12) 0 var(--s-9);
+  position: relative;
+  z-index: 1;
+
+  .hboot {
+    justify-content: center;
+  }
+
+  h1 {
+    font-size: clamp(32px,4vw,56px);
+    margin: var(--s-5) 0 var(--s-4);
+  }
+
+  p {
+    color: var(--soft);
+    max-width: 520px;
+    margin: 0 auto var(--s-6);
+  }
+
+  .ctas {
+    justify-content: center;
+  }
+}
+
+.err-code {
+  font: 800 clamp(120px,22vw,300px)/.85 var(--disp);
+  font-style: italic;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--gold);
+  letter-spacing: -.02em;
+}

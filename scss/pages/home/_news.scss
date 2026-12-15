@@ -1,0 +1,182 @@
+@use "../../abstracts" as *;
+
+// ===== Actus : une grande carte + trois petites =====
+.news {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: var(--card-gap);
+
+  @include below($bp-wide) {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  @include below($bp-sm) {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
+.nc {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  transition: border-color .25s,transform .25s;
+
+  &:hover {
+    border-color: var(--line2);
+    transform: translateY(-4px);
+  }
+
+  // Article à la une
+  &:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+
+    @include below($bp-sm) {
+      grid-column: auto;
+      grid-row: auto;
+    }
+
+    .art {
+      aspect-ratio: auto;
+      flex: 1;
+      min-height: 260px;
+
+      @include below($bp-sm) {
+        min-height: 200px;
+      }
+    }
+
+    .nb h3 {
+      font-size: clamp(30px,3vw,42px);
+    }
+
+    .nb p {
+      color: var(--soft);
+      margin-top: var(--s-3);
+      max-width: 520px;
+    }
+  }
+}
+
+// Illustration, teintée selon le type d'actu
+.art {
+  position: relative;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  background: var(--navy);
+
+  svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  // Types : Actu (doré par défaut), Vidéo, Interview, Guide
+  .tag {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    font: 700 10px var(--mono);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    padding: var(--s-1) var(--s-2);
+    background: var(--gold);
+    color: var(--navy);
+
+    &.v {
+      background: var(--red);
+      color: #fff;
+    }
+
+    &.i {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    &.g {
+      background: var(--green);
+      color: var(--navy);
+    }
+  }
+
+  .play {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 64px;
+    height: 64px;
+    display: grid;
+    place-items: center;
+    background: rgba(4,17,35,.75);
+    border: 2px solid #fff;
+    @include chamfer(12px);
+  }
+}
+
+.nb {
+  padding: var(--s-4) var(--s-5) var(--s-5);
+
+  h3 {
+    font-size: 24px;
+    line-height: 1.02;
+    margin: var(--s-2) 0 0;
+  }
+}
+
+// ===== Onglets Actus / X =====
+.ntabs {
+  display: flex;
+  gap: var(--s-1);
+  padding: var(--s-1);
+  background: var(--panel);
+  border: 1px solid var(--line);
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 40px;
+    padding: 0 var(--s-5);
+    background: none;
+    border: 0;
+    color: var(--dim);
+    font: 800 15px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    cursor: pointer;
+    transition: color .2s, background .2s;
+
+    &:hover {
+      color: var(--text);
+    }
+
+    &[aria-selected="true"] {
+      background: var(--gold);
+      color: var(--navy);
+      @include chamfer-alt(8px);
+    }
+  }
+
+  // logo X à la place de la lettre, à la hauteur des capitales
+  svg {
+    width: 13px;
+    height: 13px;
+  }
+}
+
+// Panneaux masqués (leur display: grid l'emporterait sur [hidden])
+.news[hidden],
+.xfeed[hidden],
+.nfoot [hidden] {
+  display: none;
+}
+
+// Bouton sous la grille, selon l'onglet
+.nfoot {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--s-8);
+}

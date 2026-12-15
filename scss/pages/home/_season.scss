@@ -1,0 +1,297 @@
+@use "../../abstracts" as *;
+
+// ===== Saison : évènement en cours + matchs à venir =====
+.season {
+  display: grid;
+  grid-template-columns: minmax(0,1.25fr) minmax(0,1fr);
+  gap: var(--card-gap);
+
+  @include below($bp-stack) {
+    grid-template-columns: minmax(0,1fr);
+  }
+}
+
+// Carte de l'évènement
+.ev-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: var(--s-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--s-5);
+}
+
+.ev {
+  h3 {
+    font-size: clamp(34px,4vw,54px);
+    margin: var(--s-3) 0 var(--s-2);
+  }
+
+  p {
+    color: var(--soft);
+    max-width: 520px;
+  }
+}
+
+// Jours de l'évènement
+.days {
+  display: grid;
+  // la finale un peu plus large pour que « Finale » tienne
+  grid-template-columns: repeat(4,minmax(0,1fr)) minmax(0,1.4fr);
+  gap: var(--s-2);
+  margin-top: var(--s-6);
+
+  // tablette et mobile : 3 jours puis 2 (badge au-dessus de la 1re ligne)
+  @include below($bp-md) {
+    grid-template-columns: repeat(6,minmax(0,1fr));
+    row-gap: var(--s-3);
+
+    > .day {
+      grid-column: span 2;
+    }
+
+    > .day:nth-child(n+4) {
+      grid-column: span 3;
+    }
+  }
+
+  @include below($bp-sm) {
+    column-gap: var(--s-1);
+  }
+}
+
+.day {
+  border: 1px solid var(--line2);
+  padding: var(--s-3);
+  background: var(--bg);
+  position: relative;
+
+  b {
+    display: block;
+    font: 800 26px var(--disp);
+    font-style: italic;
+
+    @include below($bp-sm) {
+      font-size: 18px;
+    }
+  }
+
+  span {
+    @include mono-label;
+    white-space: nowrap;
+
+    @include below($bp-sm) {
+      font-size: 10px;
+    }
+  }
+
+  @include below($bp-sm) {
+    padding: var(--s-2);
+  }
+
+  &.done {
+    border-color: rgba(59,139,255,.5);
+
+    b {
+      color: var(--blue2);
+    }
+  }
+
+  // Jour en cours, avec le badge « Aujourd'hui »
+  &.now {
+    z-index: 1; // le badge passe au-dessus des cases voisines
+    border-color: var(--gold);
+    background: rgba(255,197,61,.08);
+
+    b {
+      color: var(--gold);
+    }
+
+    &::after {
+      content: attr(data-badge);
+      position: absolute;
+      top: -9px;
+      right: 8px;
+      background: var(--gold);
+      color: var(--navy);
+      font: 700 9px var(--mono);
+      text-transform: uppercase;
+      padding: 2px var(--s-2);
+      white-space: nowrap;
+    }
+  }
+}
+
+// Chiffres clés
+.evfacts {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  border-top: 1px solid var(--line);
+  margin-top: var(--s-6);
+
+  div {
+    padding: var(--s-4) var(--s-4) 0 0;
+  }
+
+  b {
+    display: block;
+    font: 800 40px/1 var(--disp);
+    font-style: italic;
+    color: var(--gold);
+
+    @include below($bp-sm) {
+      font-size: 32px;
+    }
+  }
+
+  span {
+    @include mono-label;
+  }
+}
+
+// Carte des matchs à venir
+.rs {
+  h3 {
+    font-size: 34px;
+    margin: var(--s-3) 0 var(--s-4);
+  }
+
+  .more {
+    margin-top: var(--s-4);
+    padding-top: var(--s-4);
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--s-3);
+    flex-wrap: wrap;
+
+    // Lien « Voir le bracket » : ouvre la pop-up du bracket
+    button {
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      font: 700 12px var(--mono);
+      text-transform: uppercase;
+      color: var(--blue2);
+
+      &:hover {
+        color: var(--gold);
+      }
+    }
+  }
+}
+
+.rlist {
+  container: rlist / inline-size;
+  display: grid;
+  gap: var(--s-2);
+}
+
+// Ligne de match : équipe A · horaire · équipe B
+.rm {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+  gap: var(--s-3);
+  align-items: center;
+  padding: var(--s-3) var(--s-4);
+  background: var(--bg);
+  border: 1px solid var(--line);
+
+  small {
+    grid-column: 1/-1;
+    @include mono-label;
+    letter-spacing: .04em;
+  }
+
+  b {
+    font: 800 18px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: .02em;
+    color: var(--dim);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    // marge pour l'italique : sans elle, overflow rogne le haut des lettres penchées
+    padding: 2px .25em;
+    margin: -2px -.25em;
+
+    &:last-of-type {
+      text-align: right;
+    }
+  }
+
+  .sc {
+    font: 800 24px var(--disp);
+    font-style: italic;
+    white-space: nowrap;
+    padding: 2px var(--s-3);
+    background: var(--panel2);
+
+    i {
+      font-style: italic;
+      color: var(--gold);
+    }
+  }
+
+  // Carte étroite (mobile, tablette) : les deux équipes l'une sous l'autre,
+  // horaire à droite, pour laisser toute la largeur aux noms
+  @container rlist (max-width: 540px) {
+    grid-template-columns: minmax(0,1fr) auto;
+    row-gap: var(--s-1);
+
+    b {
+      grid-column: 1;
+
+      &:last-of-type {
+        text-align: left;
+      }
+    }
+
+    small {
+      margin-bottom: var(--s-1);
+    }
+
+    .sc {
+      grid-column: 2;
+      grid-row: 2 / span 2;
+      min-width: 4.2em;
+      text-align: center;
+    }
+  }
+
+  // très petits écrans : noms un peu plus petits
+  @container rlist (max-width: 320px) {
+    gap: var(--s-2);
+    padding: var(--s-3);
+
+    b {
+      font-size: 16px;
+    }
+
+    &.up .sc {
+      font-size: 15px;
+      padding: var(--s-1) var(--s-2);
+    }
+  }
+
+  @container rlist (max-width: 260px) {
+    b {
+      font-size: 15px;
+    }
+  }
+
+  &.up {
+    b {
+      color: var(--text);
+    }
+
+    .sc {
+      font-size: 18px;
+      color: var(--gold);
+      padding: var(--s-1) var(--s-3);
+    }
+  }
+}

@@ -1,0 +1,178 @@
+@use "../abstracts" as *;
+
+// ===== Reset et éléments de base =====
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.55 var(--body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+
+  @include below($bp-sm) {
+    font-size: 16px;
+  }
+
+  // Halo bleu et grille de fond
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: .5;
+    background:
+      radial-gradient(1200px 600px at 85% -10%,rgba(59,139,255,.22),transparent 60%),
+      linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 88px,
+      linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/88px 100%;
+    mask-image: linear-gradient(#000,transparent 75%);
+  }
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+// ===== Mise en page et typographie communes =====
+.wrap {
+  max-width: calc(var(--content) + 2*var(--gut));
+  margin: 0 auto;
+  padding: 0 var(--gut);
+  position: relative;
+  z-index: 1;
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--disp);
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  line-height: .95;
+  letter-spacing: .005em;
+}
+
+h2 {
+  font-size: clamp(40px,5.4vw,76px);
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.blue {
+  color: var(--blue2);
+}
+
+section {
+  padding: var(--section-y) 0;
+  position: relative;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+// Numéro de section : étiquette dorée inclinée + filet
+.sid {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  margin-bottom: var(--s-5);
+
+  .n {
+    font: 700 12px var(--mono);
+    color: var(--navy);
+    background: var(--gold);
+    padding: var(--s-1) var(--s-2);
+    transform: skewX(-12deg);
+  }
+
+  .l {
+    flex: 1;
+    max-width: 120px;
+    height: 1px;
+    background: var(--line2);
+  }
+}
+
+// En-tête de section : titre à gauche, texte à droite
+.shead {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: var(--s-6);
+  flex-wrap: wrap;
+  margin-bottom: var(--head-gap);
+
+  p {
+    color: var(--soft);
+    max-width: 520px;
+  }
+}
+
+.ctas {
+  display: flex;
+  gap: var(--s-3);
+  flex-wrap: wrap;
+}
+
+// Ligne de commande au-dessus des titres, avec curseur clignotant
+.hboot {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-bottom: var(--s-5);
+
+  b {
+    color: var(--gold);
+    font-weight: 700;
+  }
+}
+
+.cursor {
+  display: inline-block;
+  width: 8px;
+  height: 14px;
+  background: var(--gold);
+  animation: blink 1s steps(1) infinite;
+  vertical-align: -2px;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}

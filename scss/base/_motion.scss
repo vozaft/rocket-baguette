@@ -1,0 +1,16 @@
+@use "../abstracts" as *;
+
+// ===== Animations réduites =====
+// En dernier : doit l'emporter sur toutes les animations et transitions.
+@include reduced-motion {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

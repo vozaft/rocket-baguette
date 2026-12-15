@@ -1,0 +1,26 @@
+@use "../abstracts" as *;
+
+// ===== Icônes des réseaux =====
+// Variantes : barre du haut (.tsoc), menu mobile (.socials), footer (.fsoc)
+.soc {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  border: 1px solid var(--line2);
+  background: var(--panel);
+  @include chamfer(8px);
+  transition: .2s;
+
+  &:hover {
+    color: var(--navy);
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+
+  svg {
+    width: 19px;
+    height: 19px;
+  }
+}

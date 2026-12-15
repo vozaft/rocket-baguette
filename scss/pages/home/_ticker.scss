@@ -1,0 +1,62 @@
+@use "../../abstracts" as *;
+
+// ===== Ticker des actus (bas du hero) =====
+.ticker {
+  margin-top: var(--s-9);
+  border-block: 1px solid var(--line);
+  background: var(--navy);
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+
+  .lab {
+    flex: none;
+    background: var(--gold);
+    color: var(--navy);
+    font: 800 16px var(--disp);
+    font-style: italic;
+    text-transform: uppercase;
+    padding: var(--s-4) var(--s-5);
+    letter-spacing: .04em;
+    position: relative;
+    z-index: 1;
+    clip-path: polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%);
+  }
+
+  &:hover .marq {
+    animation-play-state: paused;
+  }
+}
+
+// Défilement continu : le contenu est doublé pour boucler sans saut
+.marq {
+  display: flex;
+  flex: none;
+  width: max-content;
+  white-space: nowrap;
+  align-items: center;
+  animation: marq 48s linear infinite;
+
+  span {
+    flex: none;
+    padding-left: var(--s-8);
+    font: 600 16px var(--disp);
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    color: var(--soft);
+
+    &::before {
+      content: "◆";
+      color: var(--blue);
+      margin-right: var(--s-4);
+      font-size: 10px;
+      vertical-align: 2px;
+    }
+  }
+}
+
+@keyframes marq {
+  to {
+    transform: translateX(-50%);
+  }
+}

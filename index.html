@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rocket Baguette — L'esport Rocket League en VF</title>
+<meta name="description" content="Concept de refonte du site de Rocket Baguette, la web TV française de l'esport Rocket League : lecteur Twitch, évènement en cours, bracket, pick'ems, actus et crew.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:ital,wght@0,600;0,800;1,800&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/logo-rb.png" type="image/png">
+</head>
+<body class="has-concept">
+<aside class="concept" role="note"><span><b>Site concept non officiel</b> · Réalisé par <a href="https://github.com/vozaft" target="_blank" rel="author noopener">vozaft</a>, sans lien avec Rocket Baguette</span></aside>
+
+<header class="top"><div class="wrap">
+  <a href="#top" class="logo" aria-label="Rocket Baguette, accueil"><img src="img/logo-rb.png" alt="" width="46" height="46"><b>Rocket<span>Baguette</span></b></a>
+  <nav class="nav" aria-label="Menu principal">
+    <a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a>
+    <a href="http://rocketbaguette.lmn8.fr" class="ext" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a>
+  </nav>
+  <div class="tsoc" id="tsoc"></div>
+  <a href="https://www.twitch.tv/rocketbaguette/" target="_blank" rel="noopener" class="btn btn-p" aria-label="Regarder le live">Regarder <span class="kbd">R</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Ouvrir le menu"><i></i></button>
+</div></header>
+<div class="mnav" id="mnav">
+  <nav aria-label="Menu mobile">
+    <a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a>
+    <a href="http://rocketbaguette.lmn8.fr" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a>
+  </nav>
+  <div class="mfoot">
+    <div class="socials" id="msoc"></div>
+    <a href="https://www.twitch.tv/rocketbaguette/" target="_blank" rel="noopener" class="btn btn-p">Regarder le live</a>
+  </div>
+</div>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <div class="mono hboot"><b>&gt;</b> web_tv_esport // rlcs_en_vf <span class="cursor"></span></div>
+      <h1>L'esport Rocket League <em>en VF.</em></h1>
+      <p class="lead">Rocket Baguette commentent les RLCS en français et organisent des compétitions européennes. Toute la saison, les matchs, les analyses et les fous rires, sur Twitch.</p>
+      <div class="ctas" id="hctas"></div>
+    </div>
+
+    <div>
+      <div class="pbar brk"><div class="boot" id="hboot"></div></div>
+      <div class="player brk" aria-label="Stream en direct">
+        <div class="screen">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Dernières actus">
+    <span class="lab">Flash</span>
+    <div class="marq" id="marq"></div>
+  </div>
+</section>
+
+<section id="saison">
+  <div class="wrap">
+    <div class="sid"><span class="n">01</span><span class="mono">La saison en cours</span><span class="l"></span></div>
+    <div class="shead"><h2>Tous les RLCS,<br><span class="blue">commentés en français.</span></h2><p>Du Kick-Off aux Worlds, Rocket Baguette diffusent chaque étape de la saison officielle avec leur crew de casters.</p></div>
+    <div class="season" id="season"></div>
+    <div class="card bracket brk" id="bracket"></div>
+    <dialog class="wdlg" id="wdlg" aria-labelledby="wdlg-t"><div class="wdlg-in brk"><div class="wdlg-sc">
+      <div class="wdlg-hd"><div><span class="mono">Proposition de refonte</span><h2 id="wdlg-t">Salut <span>Rocket Baguette</span> !</h2></div><button type="button" class="bclose" id="wclose" aria-label="Fermer">✕</button></div>
+      <p class="wdlg-lead">Voici une proposition de nouvelle page d'accueil pour votre site, réalisée de ma propre initiative. Quelques repères avant de la parcourir :</p>
+      <ul class="wdlg-pts">
+        <li><i>01</i><div><b>Seule la page d'accueil existe</b><p>Les autres pages restent à concevoir : les liens du menu, du footer et de certains boutons ne mènent nulle part pour l'instant. Seuls la boutique, le circuit RBRS et vos réseaux s'ouvrent sur leur vrai site.</p></div></li>
+        <li><i>02</i><div><b>La date est figée au 11 décembre 2026</b><p>La page montre le vendredi 11 décembre 2026 à 15h30, troisième jour du RLCS Club Kick-Off : programme, résultats et bracket sont ceux de ce moment-là.</p></div></li>
+        <li><i>03</i><div><b>Le lecteur est bien réel</b><p>Il affiche votre vraie chaîne Twitch, que vous soyez en live ou non au moment de la visite.</p></div></li>
+      </ul>
+      <div class="wdlg-ft"><span class="sig">Bonne visite · <a href="https://github.com/vozaft" target="_blank" rel="author noopener">vozaft</a></span><button type="button" class="btn btn-p" id="wgo">Découvrir la page ▸</button></div>
+    </div></div></dialog>
+    <dialog class="bdlg" id="bdlg" aria-labelledby="bdlg-t"><div class="bdlg-in brk"><div class="bhd"><div><span class="mono">Club Kick-Off · 24 équipes</span><h3 id="bdlg-t">Bracket complet</h3></div><button type="button" class="bclose" id="bclose" aria-label="Fermer">✕</button></div><div class="bscroll" id="bfull"></div></div></dialog>
+  </div>
+</section>
+
+<section id="pickems" style="background:linear-gradient(180deg,transparent,rgba(4,17,35,.75) 20%,rgba(4,17,35,.75) 80%,transparent)">
+  <div class="wrap pk">
+    <div class="side">
+      <div class="sid"><span class="n">02</span><span class="mono">Pick'ems du crew</span><span class="l"></span></div>
+      <h2>Qui a le<br><span class="gold">meilleur flair ?</span></h2>
+      <p>Chaque jour, les casters parient sur l'Upper et le Lower Bracket. Les points tombent après chaque journée, et les excuses aussi.</p>
+      <a href="https://x.com/rocketbaguette" target="_blank" rel="noopener" class="btn btn-gold">Donner mes pronos sur X ▸</a>
+    </div>
+    <div class="board brk">
+      <div class="bhead"><span class="mono" id="pkstep"></span><span class="mono" style="color:var(--gold)" id="pkev"></span></div>
+      <div class="rows" id="board"></div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sid"><span class="n">03</span><span class="mono">À la une</span><span class="l"></span></div>
+    <div class="shead"><h2>Les actus<br><span class="blue">de la scène.</span></h2>
+      <div class="ntabs" role="tablist" aria-label="Source des actus">
+        <button type="button" role="tab" id="tab-news" aria-controls="newsgrid" aria-selected="true">Actus</button>
+        <button type="button" role="tab" id="tab-x" aria-controls="nt-x" aria-selected="false" tabindex="-1" aria-label="Sur X">Sur <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></button>
+      </div>
+    </div>
+    <div class="news" id="newsgrid" role="tabpanel" aria-labelledby="tab-news"></div>
+    <div class="xfeed" id="nt-x" role="tabpanel" aria-labelledby="tab-x" hidden>
+      <article class="xp"><div class="xp-hd"><img class="xp-av" src="img/logo-rb.png" alt="" width="44" height="44"><div><b>Rocket Baguette <svg class="xp-v" viewBox="0 0 22 22" aria-label="Compte certifié"><path fill="currentColor" d="M20.4 11c0-1.3-.8-2.5-2-3 .3-1.3-.1-2.6-1-3.5s-2.2-1.3-3.5-1c-.6-1.2-1.7-2-3-2s-2.5.8-3 2c-1.3-.3-2.6.1-3.5 1S3.1 6.7 3.4 8c-1.2.5-2 1.7-2 3s.8 2.5 2 3c-.3 1.3.1 2.6 1 3.5s2.2 1.3 3.5 1c.5 1.2 1.7 2 3 2s2.5-.8 3-2c1.3.3 2.6-.1 3.5-1s1.3-2.2 1-3.5c1.2-.5 2-1.7 2-3z"/><path fill="#fff" d="M9.6 14.9 6.4 11.7l1.3-1.3 1.9 1.9 4.6-5 1.4 1.3z"/></svg></b><span>@RocketBaguette · <a href="https://x.com/RocketBaguette/status/2131394824796586211" target="_blank" rel="noopener">5 min</a></span></div><svg class="xp-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></div>
+        <p><b>📢 TROISIÈME JOUR &amp; PREMIER JOUR DEVANT LE PUBLIC DANS CE <span class="hl">#RLCS</span> CLUB KICK-OFF 🇬🇧 !</b></p>
+        <p>Aujourd'hui, on joue les 4 matchs de Round 3 Lower ÉLIMINATOIRES ! Rejoignez-nous en direct de Londres.🔥</p>
+        <p>🎙️ <span class="hl">@BachiFM_</span>, <span class="hl">@YoursBoyan</span>, <span class="hl">@EkonRL</span>, <span class="hl">@FinishRL</span>, <span class="hl">@ImaginaXion_RL</span> &amp; <span class="hl">@LifeIsCoolBRO</span></p>
+        <p>⤵️⤵️⤵️</p>
+        <img class="xp-img" src="img/x/kickoff-lower-bracket.jpg" alt="Lower bracket du Club Kick-Off avant le Round 3" width="806" height="1008" loading="lazy">
+        <div class="xp-st"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a7 7 0 0 1 7-7h2a7 7 0 0 1 0 14h-1l-5 3v-4a7 7 0 0 1-3-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>0</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12V9.5A3.5 3.5 0 0 1 7.5 6H18M15 3l3 3-3 3M20 12v2.5a3.5 3.5 0 0 1-3.5 3.5H6M9 21l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>9</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20v-9M20 20v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>812</span></div>
+      </article>
+      <article class="xp"><div class="xp-hd"><img class="xp-av" src="img/logo-rb.png" alt="" width="44" height="44"><div><b>Rocket Baguette <svg class="xp-v" viewBox="0 0 22 22" aria-label="Compte certifié"><path fill="currentColor" d="M20.4 11c0-1.3-.8-2.5-2-3 .3-1.3-.1-2.6-1-3.5s-2.2-1.3-3.5-1c-.6-1.2-1.7-2-3-2s-2.5.8-3 2c-1.3-.3-2.6.1-3.5 1S3.1 6.7 3.4 8c-1.2.5-2 1.7-2 3s.8 2.5 2 3c-.3 1.3.1 2.6 1 3.5s2.2 1.3 3.5 1c.5 1.2 1.7 2 3 2s2.5-.8 3-2c1.3.3 2.6-.1 3.5-1s1.3-2.2 1-3.5c1.2-.5 2-1.7 2-3z"/><path fill="#fff" d="M9.6 14.9 6.4 11.7l1.3-1.3 1.9 1.9 4.6-5 1.4 1.3z"/></svg></b><span>@RocketBaguette · <a href="https://x.com/RocketBaguette/status/2131373452875423867" target="_blank" rel="noopener">1 h</a></span></div><svg class="xp-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></div>
+        <p><b>💯 PICK'EMS KICK-OFF CLUB <span class="hl">#RLCS</span> | Qui remportera son 1/4 de finale Lower Bracket et continuera l'aventure ?</b></p>
+        <p>Plutôt Vitality ou Rebellion ? Plutôt NIP ou FUT ? 🔥</p>
+        <p>Vous êtes d'accord avec nos analystes ? 👀</p>
+        <img class="xp-img" src="img/x/pickems-lower-r3.jpg" alt="Pick'ems du crew pour le Round 3 Lower" width="806" height="1008" loading="lazy">
+        <div class="xp-st"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a7 7 0 0 1 7-7h2a7 7 0 0 1 0 14h-1l-5 3v-4a7 7 0 0 1-3-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>3</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12V9.5A3.5 3.5 0 0 1 7.5 6H18M15 3l3 3-3 3M20 12v2.5a3.5 3.5 0 0 1-3.5 3.5H6M9 21l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>4</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>121</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20v-9M20 20v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>9,8 k</span></div>
+      </article>
+      <article class="xp"><div class="xp-hd"><img class="xp-av" src="img/logo-rb.png" alt="" width="44" height="44"><div><b>Rocket Baguette <svg class="xp-v" viewBox="0 0 22 22" aria-label="Compte certifié"><path fill="currentColor" d="M20.4 11c0-1.3-.8-2.5-2-3 .3-1.3-.1-2.6-1-3.5s-2.2-1.3-3.5-1c-.6-1.2-1.7-2-3-2s-2.5.8-3 2c-1.3-.3-2.6.1-3.5 1S3.1 6.7 3.4 8c-1.2.5-2 1.7-2 3s.8 2.5 2 3c-.3 1.3.1 2.6 1 3.5s2.2 1.3 3.5 1c.5 1.2 1.7 2 3 2s2.5-.8 3-2c1.3.3 2.6-.1 3.5-1s1.3-2.2 1-3.5c1.2-.5 2-1.7 2-3z"/><path fill="#fff" d="M9.6 14.9 6.4 11.7l1.3-1.3 1.9 1.9 4.6-5 1.4 1.3z"/></svg></b><span>@RocketBaguette · <a href="https://x.com/RocketBaguette/status/2131343245837996340" target="_blank" rel="noopener">3 h</a></span></div><svg class="xp-x" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></div>
+        <p><b>🎯 PICK'EMS JOUR 2 | La deuxième journée a fait des dégâts !</b></p>
+        <p>👨‍🦲 Coup dur pour masterChauve : les paris n'ont pas été payants...<br>🐐 La course en tête pour Life !</p>
+        <p>🥇 <span class="hl">@LifeIsCoolBRO</span> - 12pts<br>🥈 <span class="hl">@BachiFM_</span> - 11pts<br>🥉 <span class="hl">@YoursBoyan</span>, <span class="hl">@FinishRL</span>, <span class="hl">@EkonRL</span> - 10pts<br>4️⃣ <span class="hl">@ImaginaXion_RL</span> - 9pts</p>
+        <div class="xp-quote"><div class="xp-qhd"><img src="img/logo-rb.png" alt="" width="20" height="20"><b>Rocket Baguette <svg class="xp-v" viewBox="0 0 22 22" aria-label="Compte certifié"><path fill="currentColor" d="M20.4 11c0-1.3-.8-2.5-2-3 .3-1.3-.1-2.6-1-3.5s-2.2-1.3-3.5-1c-.6-1.2-1.7-2-3-2s-2.5.8-3 2c-1.3-.3-2.6.1-3.5 1S3.1 6.7 3.4 8c-1.2.5-2 1.7-2 3s.8 2.5 2 3c-.3 1.3.1 2.6 1 3.5s2.2 1.3 3.5 1c.5 1.2 1.7 2 3 2s2.5-.8 3-2c1.3.3 2.6-.1 3.5-1s1.3-2.2 1-3.5c1.2-.5 2-1.7 2-3z"/><path fill="#fff" d="M9.6 14.9 6.4 11.7l1.3-1.3 1.9 1.9 4.6-5 1.4 1.3z"/></svg></b><span>· 10 déc.</span></div>
+          <p>💯 PICK'EMS KICK-OFF CLUB <span class="hl">#RLCS</span> | Qui remportera son match d'Upper Bracket &amp; qui sera encore en vie dans le Lower à la fin de la journée ? <span class="hl">@EkonRL</span> se démarque énormément, est-ce que ce sera payant ? 🎰</p>
+          <img src="img/x/pickems-jour2.jpg" alt="Pick'ems du crew pour la deuxième journée" width="806" height="1008" loading="lazy"></div>
+        <div class="xp-st"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a7 7 0 0 1 7-7h2a7 7 0 0 1 0 14h-1l-5 3v-4a7 7 0 0 1-3-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>0</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12V9.5A3.5 3.5 0 0 1 7.5 6H18M15 3l3 3-3 3M20 12v2.5a3.5 3.5 0 0 1-3.5 3.5H6M9 21l-3-3 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>3</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>44</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M10 20V5M15 20v-9M20 20v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>6,1 k</span></div>
+      </article>
+    </div>
+    <div class="nfoot">
+      <a href="#" class="btn btn-g" data-for="tab-news">Toutes les news</a>
+      <a href="https://x.com/rocketbaguette" target="_blank" rel="noopener" class="btn btn-g" data-for="tab-x" hidden>Suivre @rocketbaguette</a>
+    </div>
+  </div>
+</section>
+
+<section id="competitions" style="padding-top:0">
+  <div class="wrap">
+    <div class="sid"><span class="n">04</span><span class="mono">Nos compétitions</span><span class="l"></span></div>
+    <div class="shead"><h2>On ne fait pas que<br><span class="gold">commenter.</span></h2><p>Rocket Baguette organisent leurs propres tournois européens, ouverts à la communauté comme aux équipes confirmées.</p></div>
+    <div class="comps" id="comps"></div>
+  </div>
+</section>
+
+<section id="crew" style="padding-top:0">
+  <div class="wrap">
+    <div class="sid"><span class="n">05</span><span class="mono">Le crew</span><span class="l"></span></div>
+    <div class="shead"><h2>Les voix<br><span class="blue">de la VF.</span></h2><p>Un collectif de passionnés : casters au micro, production en régie, réseaux sociaux et identité graphique.</p></div>
+    <div class="crew" id="casters"></div>
+    <div class="teams" id="teams"></div>
+  </div>
+</section>
+
+<section id="boutique" style="padding-top:0">
+  <div class="wrap band3">
+    <a class="pr aw" href="#">
+      <svg class="pr-ico" viewBox="0 0 54 54" aria-hidden="true"><path d="M16 6h22v12a11 11 0 0 1-22 0z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 10H7a9 9 0 0 0 9 13M38 10h9a9 9 0 0 1-9 13M27 29v10M17 47h20M20 39h14v8H20z" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+      <span class="mono" style="color:var(--gold2)">Cérémonie</span><h3>Awards</h3><p>Les meilleurs joueurs, actions et moments de la saison francophone.</p><span class="mono" style="color:var(--gold)">Voir le palmarès</span>
+    </a>
+    <a class="pr shop brk" href="http://rocketbaguette.lmn8.fr" target="_blank" rel="noopener">
+      <svg class="bgs" viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="rgba(255,255,255,.08)" stroke-width="18"><path d="M-40 300L260 -20"/><path d="M40 300L340 -20"/><path d="M120 300L420 -20"/></g></svg>
+      <svg class="pr-ico" viewBox="0 0 54 54" aria-hidden="true"><path d="M9 17h36l-3 30H12z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M19 22v-8a8 8 0 0 1 16 0v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <span class="mono" style="color:#cfe0ff">Boutique officielle</span><h3>Le Shop</h3><p>Maillots, hoodies et goodies aux couleurs de la baguette la plus rapide d'Europe.</p><span class="btn btn-gold" style="align-self:start">Visiter le shop ▸</span>
+    </a>
+    <a class="pr dec" href="#">
+      <svg class="pr-ico" viewBox="0 0 54 54" aria-hidden="true"><g transform="rotate(-40 27 27)" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="-1" y="16" width="56" height="22" rx="11"/><path d="M12 20q5 7 0 14M22 19q5 8 0 16M32 19q5 8 0 16M42 20q4 7 0 14"/></g></svg>
+      <span class="mono">In-game</span><h3>Décals</h3><p>Habille ta voiture aux couleurs Rocket Baguette.</p><span class="mono" style="color:var(--blue2)">Découvrir</span>
+    </a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="join brk">
+      <div>
+        <div class="sid"><span class="n">06</span><span class="mono">La commu</span><span class="l"></span></div>
+        <h2>Rejoins la<br><span class="gold">boulangerie.</span></h2>
+        <p>Discord, clips, coulisses et annonces de tournois : suis Rocket Baguette partout où ça parle de Rocket League en français.</p>
+      </div>
+      <div class="sgrid" id="sgrid"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><a href="#top" class="logo"><img src="img/logo-rb.png" alt="" width="46" height="46"><b>Rocket<span>Baguette</span></b></a><p>Esport Rocket League et diffuseur RLCS en français. Casts, compétitions et actu de la plus grande commu francophone du jeu.</p></div>
+      <div class="fcol"><h4>Pages</h4><a href="#">News</a><a href="#">RLCS</a><a href="#">Compétitions</a><a href="#">Awards</a><a href="http://rocketbaguette.lmn8.fr" target="_blank" rel="noopener">Shop</a><a href="#">Décals</a><a href="#">À propos</a></div>
+      <div class="fcol"><h4>Réseaux</h4><div class="fsoc" id="fsoc"></div></div>
+      <div class="fcol"><h4>Légal</h4><a href="#">Mentions légales</a></div>
+    </div>
+    <div class="fmark" aria-hidden="true">Rocket Baguette</div>
+    <div class="fbot mono"><span>© <span id="fyear">2026</span> Rocket Baguette</span><span class="credit">Site conçu et développé par <a href="https://github.com/vozaft" target="_blank" rel="author noopener">vozaft</a></span></div>
+  </div>
+</footer>
+
+
+
+<script>
+{
+const I={
+ twitch:'<path d="M4 3h17v11l-5 5h-4l-3 3H7v-3H3V7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M11 8v5M16 8v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ youtube:'<rect x="2.5" y="5" width="19" height="14" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9l5 3-5 3z" fill="currentColor"/>',
+ x:'<path transform="translate(2.5 2.5) scale(.79)" fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>',
+ discord:'<path d="M7 6.5c3-1.3 7-1.3 10 0l2 3.5c1 2.6 1.3 5 1 7.5-1.6 1.2-3.2 1.9-4.8 2.2l-1-1.8M7 6.5L5 10c-1 2.6-1.3 5-1 7.5 1.6 1.2 3.2 1.9 4.8 2.2l1-1.8M8 16.5c2.6 1.2 5.4 1.2 8 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.3" cy="12.5" r="1.4" fill="currentColor"/><circle cx="14.7" cy="12.5" r="1.4" fill="currentColor"/>',
+ instagram:'<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/>',
+ tiktok:'<path d="M14 3v11.5a3.5 3.5 0 11-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M14 3c.4 2.8 2.2 4.6 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
+ facebook:'<path d="M14 21v-8h3l.5-3.5H14V7.8c0-1 .4-1.8 1.9-1.8H18V3.2c-.6-.1-1.7-.2-2.8-.2-2.6 0-4.2 1.6-4.2 4.4v2.1H8V13h3v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>'
+};
+const ico=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+const S=[
+ ['discord','Discord','https://discord.gg/rocketbaguette','Le QG de la commu, rejoins-nous'],
+ ['twitch','Twitch','https://www.twitch.tv/rocketbaguette/','Les casts en direct'],
+ ['youtube','YouTube','https://www.youtube.com/rocketbaguette/','Replays et best-of'],
+ ['x','X','https://x.com/rocketbaguette','Toutes les actualités'],
+ ['tiktok','TikTok','https://www.tiktok.com/@rocketbaguette','Les meilleures actions'],
+ ['instagram','Instagram','https://www.instagram.com/rocketbaguette','Clips et interviews'],
+ ['facebook','Facebook','https://www.facebook.com/rocketbaguette/','Toutes les annonces']
+];
+const socBtn=s=>`<a class="soc" href="${s[2]}" target="_blank" rel="noopener" aria-label="${s[1]}" title="${s[1]}">${ico(s[0])}</a>`;
+document.getElementById('tsoc').innerHTML=S.map(socBtn).join('');
+document.getElementById('msoc').innerHTML=S.map(socBtn).join('');
+document.getElementById('fsoc').innerHTML=S.map(socBtn).join('');
+document.getElementById('fyear').textContent=new Date().getFullYear();
+const disc=S.find(s=>s[0]==='discord');
+document.getElementById('sgrid').innerHTML=[disc,...S.filter(s=>s!==disc)].map(s=>`<a class="sg${s[0]==='discord'?' dc':''}" href="${s[2]}" target="_blank" rel="noopener">${ico(s[0])}<span><b>${s[1]}</b><small>${s[3]}</small></span></a>`).join('');
+
+// DÉMO FIGÉE : la page montre le vendredi 11 décembre 2026 à 15h30 (jour 3 du Club Kick-Off).
+// Les dates sont exprimées en jours avant/après ce 11 décembre (du 9 au 13 décembre).
+const D0=new Date(2026,11,11),p2=n=>String(n).padStart(2,'0');
+const ymd=n=>{const d=new Date(D0.getFullYear(),D0.getMonth(),D0.getDate()+n);return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())};
+const at=(n,hm)=>ymd(n)+'T'+hm+':00';
+const NOW=new Date(at(0,'15:30')); // heure simulée
+const RB={
+ twitch:'https://www.twitch.tv/rocketbaguette/',
+ event:{circuit:'RLCS Club Championship 2027',name:'Club Kick-Off',start:ymd(-2),end:ymd(2),
+   desc:'Premier rendez-vous du RLCS Club Championship 2027. Une seule équipe soulèvera le premier titre de la saison.'},
+ // premier match de chaque journée
+ schedule:[at(-2,'14:00'),at(-1,'14:00'),at(0,'16:00'),at(1,'16:00'),at(2,'16:00')],
+ // vrais matchs du Club Kick-Off (source : Team-AAA, 11 déc. 2026)
+ upcoming:[
+   {d:0,h:'16:00',phase:'Lower Round 3 · BO7',a:'NRG Esports',b:'Team Heretics'},
+   {d:0,h:'17:15',phase:'Lower Round 3 · BO7',a:'Twisted Minds',b:'Team Vision'},
+   {d:0,h:'18:30',phase:'Lower Round 3 · BO7',a:'Ninjas in Pyjamas',b:'FUT Esports'}],
+ // score null = match à venir (jour relatif, horaire)
+ bracket:{
+  upper:[
+   ['Round 1',[['Pioneers',3,'Wolves Esports',2],['Spacestation',3,'Geekay Esports',1],['PWR',3,'Team Heretics',1],['Twisted Minds',3,'M80',1],['FURIA Esports',3,'Wildcard',1],['NRG Esports',3,'PCS Stride',1],['Team Vision',3,'FaZe Clan',1],['Karmine Corp',3,'Manchester City',1]]],
+   ['Round 2',[['Team Falcons',3,'Pioneers',0],['Ninjas in Pyjamas',3,'Spacestation',1],['Gentle Mates',3,'PWR',0],['Twisted Minds',3,'Shopify Rebellion',0],['FURIA Esports',3,'All Gamers',1],['NRG Esports',3,'FUT Esports',2],['Gen.G Mobil1',3,'Team Vision',0],['Vitality',3,'Karmine Corp',0]]],
+   ['Quarts',[['Team Falcons',3,'Ninjas in Pyjamas',1],['Gentle Mates',3,'Twisted Minds',2],['FURIA Esports',3,'NRG Esports',0],['Gen.G Mobil1',3,'Vitality',2]]],
+   ['Demi-finales',[['Team Falcons',null,'Gen.G Mobil1',null,1,'17:15'],['FURIA Esports',null,'Gentle Mates',null,1,'16:00']]],
+   ['Finale Upper',[['À déterminer',null,'À déterminer',null,2]]],
+   ['Grande finale',[['À déterminer',null,'À déterminer',null,2]]]],
+  lower:[
+   ['Round 1',[['PCS Stride',3,'Karmine Corp',1],['Team Vision',3,'Wildcard',2],['Team Heretics',3,'Spacestation',0],['M80',3,'Pioneers',1],['All Gamers',3,'FaZe Clan',1],['FUT Esports',3,'Manchester City',2],['Shopify Rebellion',3,'Wolves Esports',0],['Geekay Esports',3,'PWR',1]]],
+   ['Round 2',[['Team Vision',3,'PCS Stride',1],['Team Heretics',3,'M80',2],['FUT Esports',3,'All Gamers',0],['Shopify Rebellion',3,'Geekay Esports',0]]],
+   ['Round 3',[['Twisted Minds',null,'Team Vision',null,0,'17:15'],['NRG Esports',null,'Team Heretics',null,0,'16:00'],['Ninjas in Pyjamas',null,'FUT Esports',null,0,'18:30'],['Vitality',null,'Shopify Rebellion',null,0,'19:45']]],
+   ['Round 4',[['À déterminer',null,'À déterminer',null,1],['À déterminer',null,'À déterminer',null,1]]],
+   ['Quarts',[['À déterminer',null,'À déterminer',null,2],['À déterminer',null,'À déterminer',null,2]]],
+   ['Demi-finale',[['À déterminer',null,'À déterminer',null,2]]],
+   ['Finale Lower',[['À déterminer',null,'À déterminer',null,2]]]]},
+ pickems:[['LifeIsCoolBRO',12],['BachiFM',11],['YoursBoyan',10],['FinishRL',10],['EkonRL',10],['ImaginaXion',9]],
+ ticker:[
+   "Le day 2 du Club Kick-Off prend fin : 12 équipes ont déjà plié bagage","Pick'ems : LifeIsCoolBRO prend la tête avec 12 points","Fin du Lower Round 2 : quatre nouvelles équipes disent au revoir",
+   "Best-of Club : le premier psycho en LAN RLCS","De nouvelles images de Rocket League sur Unreal Engine","Ferra explique les raisons de son retour","Les meilleurs joueurs du monde selon Dralii"]
+};
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dOnly=s=>{const[y,m,d]=s.slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+const sameDay=(a,b)=>a.toDateString()===b.toDateString();
+const evDays=e=>{const out=[],d=dOnly(e.start),end=dOnly(e.end);let i=1;while(d<=end){out.push([d.getTime()===end.getTime()&&i>1?'Finale':'J'+i,new Date(d)]);d.setDate(d.getDate()+1);i++}return out};
+const fmtDay=d=>{const t=new Date(NOW);if(sameDay(d,t))return'Aujourd\'hui';t.setDate(t.getDate()+1);if(sameDay(d,t))return'Demain';return d.toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'})};
+const fmtH=d=>d.getHours()+'h'+p2(d.getMinutes());
+const $=id=>document.getElementById(id);
+const e=RB.event,today=dOnly(ymd(0));
+const dayLbl=n=>{const d=new Date(today);d.setDate(d.getDate()+n);return fmtDay(d)};
+
+// hero
+$('hboot').innerHTML=`<b class="evt">${esc(e.name)}</b><span class="mono">${esc(e.circuit)}</span>`;
+$('hctas').innerHTML=`<a href="${RB.twitch}" target="_blank" rel="noopener" class="btn btn-p">Rejoindre le stream ▸</a><a href="#" class="btn btn-g">Voir le programme</a>`;
+
+// lecteur Twitch (le paramètre parent doit être le domaine qui héberge la page)
+document.querySelector('.screen').insertAdjacentHTML('afterbegin',`<iframe src="https://player.twitch.tv/?channel=rocketbaguette&parent=${location.hostname}&muted=true" allowfullscreen title="Lecteur Twitch Rocket Baguette"></iframe>`);
+
+// ticker
+const m=RB.ticker.map(t=>`<span>${esc(t)}</span>`).join('');$('marq').innerHTML=m+m;
+
+// évènement en cours + matchs à venir
+const DD=evDays(e),nm=RB.schedule.map(t=>new Date(t)).find(t=>t>NOW);
+const days=DD.map(([l,d])=>{const st=d<today?'done':sameDay(d,today)?'now':'';return`<div class="day ${st}"${st==='now'?' data-badge="Aujourd\'hui"':''}><b>${esc(l)}</b><span>${d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})}</span></div>`}).join('');
+const range=dOnly(e.start).getDate()+' au '+dOnly(e.end).toLocaleDateString('fr-FR',{day:'numeric',month:'short'});
+const facts=[[String(DD.length),'Jours de compétition'],[String([...RB.bracket.upper,...RB.bracket.lower].reduce((n,r)=>n+r[1].length,0)),'Matchs au programme'],[fmtH(nm),'Prochain match '+fmtDay(nm).toLowerCase()]];
+const evCard=`<article class="card ev brk"><div class="ev-top"><div><span class="live"><i></i>Évènement en cours</span><h3>${esc(e.name)}</h3><p>${esc(e.desc)}</p></div><span class="mono">${range}</span></div><div class="days">${days}</div><div class="evfacts">${facts.map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('')}</div></article>`;
+const upCard=`<article class="card rs"><span class="mono">${esc(e.name)}</span><h3>Matchs à venir</h3><div class="rlist">${RB.upcoming.map(r=>`<div class="rm up"><small>${esc(dayLbl(r.d))} · ${esc(r.phase)}</small><b>${esc(r.a)}</b><span class="sc">${r.h.replace(':','h')}</span><b>${esc(r.b)}</b></div>`).join('')}</div><div class="more"><span class="mono">Tous les matchs sont commentés en VF</span><button type="button" class="js-bopen">Voir le bracket</button></div></article>`;
+$('season').innerHTML=evCard+upCard;
+
+// bracket : aperçu de la phase finale de l'upper, bracket complet (upper + lower) en pop-up
+const tm=(t,sc,w,l)=>`<div class="bt${w?' w':''}${l?' l':''}${t==='À déterminer'?' tbd':''}"><span>${esc(t)}</span><b>${sc==null?'':sc}</b></div>`;
+const mt=([a,sa,b,sb,dn,h])=>{const done=sa!=null;return`<div class="bm${done?'':' next'}">${done?'':`<small>${esc(dayLbl(dn))}${h?' · '+h.replace(':','h'):''}</small>`}${tm(a,sa,done&&sa>sb,done&&sa<sb)}${tm(b,sb,done&&sb>sa,done&&sb<sa)}</div>`};
+const col=r=>`<div class="bcol"><span class="mono bh">${esc(r[0])}</span><div class="bms">${r[1].map(mt).join('')}</div></div>`;
+const side=(t,cls,rs)=>`<div class="bside"><span class="bs-t${cls}">${t}</span><div class="btree">${rs.map(col).join('')}</div></div>`;
+$('bracket').innerHTML=`<div class="bhd"><div><span class="mono">Bracket · aperçu</span><h3>Upper bracket · phase finale</h3></div><button type="button" class="btn btn-g bopen js-bopen">Voir le bracket complet</button></div><div class="bscroll"><div class="btree fit">${RB.bracket.upper.slice(2).map(col).join('')}</div></div>`;
+$('bfull').innerHTML=side('Upper bracket','',RB.bracket.upper)+side('Lower bracket',' lo',RB.bracket.lower);
+{const d=$('bdlg'),open=()=>{d.showModal?d.showModal():d.setAttribute('open','');document.body.style.overflow='hidden'},close=()=>{d.close?d.close():d.removeAttribute('open');document.body.style.overflow=''};
+ document.querySelectorAll('.js-bopen').forEach(b=>b.onclick=open);$('bclose').onclick=close;
+ d.addEventListener('click',ev=>{if(ev.target===d)close()});d.addEventListener('close',()=>{document.body.style.overflow=''})}
+
+// pop-up d'accueil : contexte de la maquette, ouverte à chaque chargement
+{const d=$('wdlg'),close=()=>{d.close?d.close():d.removeAttribute('open');document.body.style.overflow=''};
+ d.showModal?d.showModal():d.setAttribute('open','');document.body.style.overflow='hidden';
+ $('wclose').onclick=close;$('wgo').onclick=close;
+ d.addEventListener('click',ev=>{if(ev.target===d)close()});d.addEventListener('close',()=>{document.body.style.overflow=''})}
+
+// pick'ems : top 5, barres remplies à l'apparition du classement
+{const P=RB.pickems,max=Math.max(...P.map(r=>r[1]));let rk=0,prev=null;
+ $('pkstep').textContent='Classement';$('pkev').textContent='🎯 '+e.name;
+ $('board').innerHTML=P.slice(0,5).map((r,i)=>{if(r[1]!==prev){rk=i+1;prev=r[1]}return`<div class="row"><span class="rank">${rk}</span><span class="who">${esc(r[0])}</span><div class="bar"><i data-w="${r[1]/max*100}"></i></div><span class="pts">${r[1]} <small>pts</small></span></div>`}).join('');
+ const io=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){document.querySelectorAll('.bar i').forEach((b,i)=>setTimeout(()=>b.style.width=b.dataset.w+'%',i*90));io.disconnect()}},{threshold:.3});
+ io.observe($('board'))}
+
+
+const art=(uid,c1,c2,seed=0)=>`<svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g${uid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="#041123"/></linearGradient></defs><rect width="400" height="250" fill="url(#g${uid})"/><g stroke="rgba(255,255,255,.07)" stroke-width="${10+seed*3}">${[0,1,2,3].map(i=>`<path d="M${-60+i*120+seed*15} 280L${120+i*120+seed*15} -30"/>`).join('')}</g><circle cx="${280-seed*25}" cy="${120+seed*8}" r="${46+seed*6}" fill="none" stroke="${c2}" stroke-width="3" opacity=".55"/><circle cx="${280-seed*25}" cy="${120+seed*8}" r="14" fill="#fff" opacity=".9"/><path d="M${40+seed*10} 210 Q 160 ${120-seed*10} ${280-seed*25} ${120+seed*8}" fill="none" stroke="${c2}" stroke-width="3" stroke-dasharray="6 8" opacity=".8"/></svg>`;
+// une seule illustration (celle du 1er article), teintée selon le type d'actu
+const NC={v:['#6e1424','#ff3d52'],i:['#1a4fb0','#7cb4ff'],a:['#5c430c','#ffc53d'],g:['#0e5640','#3ddc97']};
+const N=[
+ ['v','Vidéo','Best-of Club : le premier psycho en LAN RLCS','Les plus belles actions du Club Kick-Off, commentées par le crew. Celle-là, personne ne l\'avait vue venir.',1],
+ ['i','Interview','Ferra parle de l\'équipe gentlemates','',0],
+ ['a','Actu','De nouvelles images de Rocket League sur Unreal Engine','',0],
+ ['v','Vidéo','Les meilleurs joueurs du monde selon Dralii','',1],
+ ['g','Guide','RLCS : le guide ultime de la saison','',0]
+];
+document.getElementById('newsgrid').innerHTML=N.map((n,i)=>`<a class="nc" href="#"><div class="art">${art(i,NC[n[0]][0],NC[n[0]][1])}<span class="tag ${n[0]}">${n[1]}</span>${n[4]?'<span class="play"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></span>':''}</div><div class="nb"><span class="mono">${['Il y a 2 h','Il y a 1 j','Il y a 1 j','Il y a 2 j','Guide'][i]}</span><h3>${n[2]}</h3>${n[3]?`<p>${n[3]}</p>`:''}</div></a>`).join('');
+
+// actus / X : onglets interchangeables
+{const T=[...document.querySelectorAll('.ntabs [role=tab]')];
+ const pick=t=>{T.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$(b.getAttribute('aria-controls')).hidden=!on});
+  document.querySelectorAll('.nfoot [data-for]').forEach(a=>a.hidden=a.dataset.for!==t.id)};
+ T.forEach((b,i)=>{b.onclick=()=>pick(b);b.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=T[(i+d+T.length)%T.length];pick(n);n.focus()}}})}
+
+const CI={
+ trophy:'<path d="M16 6h22v12a11 11 0 0 1-22 0z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 10H7a9 9 0 0 0 9 13M38 10h9a9 9 0 0 1-9 13M27 29v10M17 47h20M20 39h14v8H20z" fill="none" stroke="currentColor" stroke-width="3"/>',
+ solo:'<circle cx="27" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="3"/><path d="M10 48c2-10 8-16 17-16s15 6 17 16" fill="none" stroke="currentColor" stroke-width="3"/><path d="M40 6l8 8M48 6l-8 8" stroke="currentColor" stroke-width="3"/>',
+ city:'<path d="M5 48h44M9 48V22h12v26M21 48V10h14v38M35 48V28h10v20" fill="none" stroke="currentColor" stroke-width="3"/><path d="M26 18h4M26 26h4M26 34h4M13 30h4M13 38h4" stroke="currentColor" stroke-width="3"/>'
+};
+const C=[
+ ['trophy','RBRS','Le circuit Rocket Baguette, avec son site dédié, ses inscriptions et ses classements.','rbrs.rocketbaguette.com','https://rbrs.rocketbaguette.com'],
+ ['solo','Predator Solo Cup','La compétition en solo : un joueur, une voiture, aucune excuse.','Découvrir','#'],
+ ['city','Urban Series','Une série de tournois Rocket Baguette au format street, pensée pour la commu.','Découvrir','#']
+];
+document.getElementById('comps').innerHTML=C.map((c,i)=>`<a class="cp" href="${c[4]}"${c[4].startsWith('http')?' target="_blank" rel="noopener"':''}><svg class="ico" viewBox="0 0 54 54" aria-hidden="true">${CI[c[0]]}</svg><h3>${c[1]}</h3><p>${c[2]}</p><span class="go">${c[3]}</span><span class="ix">${String(i+1).padStart(2,'0')}</span></a>`).join('');
+
+// showrunners puis casters : pseudo, photo, compte X, rôle (source : rocketbaguette.com/a-propos)
+const K=[['YoursBoyan','boyan','yoursboyan','Showrunner'],['Spleen','spleen','houarnev','Showrunner'],['BachiFM','bachi','bachiFM_','Caster'],['Blanc','blanc','BLANC_OG','Caster'],['FinishRL','finish','FinishRL','Caster'],['ImaginaXion','imaginaxion','ImaginaXion_RL','Caster'],['LifeIsCoolBRO','lifeiscool','LifeIsCoolBRO','Caster'],['Razorbackrl','razorback','Razorback_RL','Caster']];
+document.getElementById('casters').innerHTML=K.map(([k,f,x,r])=>`<div class="cm"><div class="hex ph"><img src="img/crew/${f}.jpg" alt="${k}" loading="lazy" width="84" height="94"></div><b>${k}</b><span>${r}</span><div class="cm-soc"><a class="soc" href="https://x.com/${x}" target="_blank" rel="noopener" aria-label="${k} sur X" title="@${x}">${ico('x')}</a></div></div>`).join('');
+const TM=[['Production',['b3n_750w','limbo_sv','se3b']],['Réseaux sociaux',['loic_brtn','Freez','ChocoNeko','gabinbdlt']],['Identité graphique',['romain_meinieux']]];
+document.getElementById('teams').innerHTML=TM.map(t=>`<div class="tm"><span class="mono">${t[0]}</span><div>${t[1].map(n=>`<span>${n}</span>`).join('')}</div></div>`).join('');
+
+// burger
+const bg=document.querySelector('.burger'),mn=document.getElementById('mnav');
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||/input|textarea|select/i.test(e.target.tagName))return;if(e.key==='r'||e.key==='R')window.open('https://www.twitch.tv/rocketbaguette/','_blank','noopener')});
+if(window.matchMedia)matchMedia('(min-width:1061px)').addEventListener('change',e=>{if(e.matches){bg.setAttribute('aria-expanded',false);mn.classList.remove('open');document.body.classList.remove('nav-open');document.body.style.overflow=''}});
+bg.addEventListener('click',()=>{const o=bg.getAttribute('aria-expanded')!=='true';bg.setAttribute('aria-expanded',o);mn.classList.toggle('open',o);document.body.classList.toggle('nav-open',o);document.body.style.overflow=o?'hidden':''});
+mn.addEventListener('click',e=>{if(e.target.closest('a')){bg.setAttribute('aria-expanded','false');mn.classList.remove('open');document.body.classList.remove('nav-open');document.body.style.overflow=''}});
+
+}
+</script>
+</body>
+</html>
